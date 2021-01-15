@@ -1,2 +1,2 @@
-## How are images downloaded?
-On startup and every hour, photOS synchronizes (i.e. download new images and delete images not available anymore) images from WebDAV with a local folder. Thus, photOS can also show photos while the network is down.
+## How are photos downloaded?
+On startup and every hour, photOS synchronizes photos from WebDAV with a local folder (i.e. download new photos and delete photos not available anymore) . Thus, photOS can also show photos while the network is down.
