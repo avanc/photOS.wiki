@@ -2,7 +2,7 @@
 On startup and half hour, photOS synchronizes photos from WebDAV with a local folder (i.e. download new photos and delete photos not available anymore) . Thus, photOS can also show photos while the network is down.
 
 ## How do I configure the system?
-photOS does not have a nice configuration user interface (yet). Read on if you want to changes things manually...
+photOS does not have a nice configuration user interface ([yet](https://github.com/avanc/photOS/issues/10)). Read on if you want to changes things manually...
 
 ### How do I change network settings in a running system?
 _ssh_ into your device, edit `/data/etc/wpa_supplicant.conf` for wireless connection and reboot the system:
