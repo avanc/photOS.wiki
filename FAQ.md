@@ -19,14 +19,6 @@ _ssh_ into your device and edit `/data/photoframe/photoframe.conf`:
 
 On the next synchronisation the new setting are going to be used.
 
-#### or WebDAV configuration in a running system, 
-_ssh_ into your device, remount the root partition read/write, edit `DELAY` variable within `/usr/bin/photoframe.sh` and restart the script:
-
-    > ssh root@photos-xxxxxxxx
-    > mount -o remount,rw /
-    > vi /usr/bin/photoframe.sh
-    > /etc/init.d/S80photoframe restart
-
 ### How do I change the delay of the slideshow?
 _ssh_ into your device, remount the root partition read/write, edit `DELAY` variable within `/usr/bin/photoframe.sh` and restart the script:
 
