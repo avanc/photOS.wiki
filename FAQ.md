@@ -1,5 +1,5 @@
 ## How are photos downloaded?
-On startup and every hour, photOS synchronizes photos from WebDAV with a local folder (i.e. download new photos and delete photos not available anymore) . Thus, photOS can also show photos while the network is down.
+On startup and half hour, photOS synchronizes photos from WebDAV with a local folder (i.e. download new photos and delete photos not available anymore) . Thus, photOS can also show photos while the network is down.
 
 ## How do I configure the system?
 photOS does not have a nice configuration user interface (yet). Read on if you want to changes things manually...
@@ -11,6 +11,8 @@ _ssh_ into your device, remount the root partition read/write, edit `DELAY` vari
     > mount -o remount,rw /
     > vi /usr/bin/photoframe.sh
     > /etc/init.d/S80photoframe restart
+
+Please consider, that the time zone is set to UTC. Thus, you have to subtract or add hours to fit your timezone.
 
 **Note**: These changes are overwritten on the next software update!
 
