@@ -15,7 +15,7 @@ This frame is almost an exact copy of my first frame as gift for my parents.
 [[images/gallery/03/image1.jpg]]
 [[images/gallery/03/image2.jpg]]
 
-This frame was created from solid wood and hangs now in Jans floor. Find more details at [his blog](https://klomp.de/index.php/95-digitaler-fotorahmen-bilderrahmen-photoframe-selber-bauen-diy-raspberry-pi-web-internet) (german).
+This frame was created from solid wood and hangs now in Jans floor. Find more details at [his blog](https://klomp.de/index.php/95-digitaler-fotorahmen-bilderrahmen-photoframe-selber-bauen-diy-raspberry-pi-web-internet) (German).
 
 ## The easy
 [[images/gallery/04/image1.jpg]]
