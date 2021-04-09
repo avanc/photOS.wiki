@@ -6,5 +6,6 @@ At this place, additional information on photOS shall be collected. Feel free to
     * [[Installation]]
     * [[Configuration]]
     * [[Update]]
+* [[Gallery]]
 * [[FAQ]]
 
