@@ -21,8 +21,6 @@ _ssh_ into your device, remount the root partition read/write, edit `DELAY` vari
     > vi /usr/bin/photoframe.sh
     > /etc/init.d/S80photoframe restart
 
-Please consider, that the time zone is set to UTC. Thus, you have to subtract or add hours to fit your timezone.
-
 **Note**: These changes are overwritten on the next software update!
 
 ## I want the bleeding edge!
