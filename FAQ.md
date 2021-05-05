@@ -1,6 +1,12 @@
 ## How are photos downloaded?
 On startup and every half hour, photOS synchronizes photos from WebDAV to a local folder (i.e. download new photos and delete photos not available anymore). Thus, photOS can also show photos while the network is down.
 
+## What are the ssh credentials (username and password)?
+The user is `root` with an empty password:
+
+    > ssh root@photos-xxxxxxxx
+
+
 ## How do I configure the system?
 Network configuration (e.g. WiFi) has to be done directly on the SD-Card ([[Installation]]), most other options can be configured via the webui. Just type the IP of your photOS system into a browser in the same network.
 
