@@ -20,14 +20,16 @@ _ssh_ into your device, edit `/data/etc/wpa_supplicant.conf` for wireless connec
     > reboot
 
 ### How do I change the delay of the slideshow?
-_ssh_ into your device, remount the root partition read/write, edit `DELAY` variable within `/usr/bin/photoframe.sh` and restart the script:
+~~_ssh_ into your device, remount the root partition read/write, edit `DELAY` variable within `/usr/bin/photoframe.sh` and restart the script.~~
+
+Starting with photOS 0.3.0, this can be done via the webui.
+
+**Note**: If you changed the file by hand in the past, the old photoframe.sh is still active due to overlay fs _magic_. This will cause problems with photOS >= 0.3.0. and manual intervention is needed:
 
     > ssh root@photos-xxxxxxxx
-    > mount -o remount,rw /
-    > vi /usr/bin/photoframe.sh
-    > /etc/init.d/S80photoframe restart
+    > rm /data/usr/bin/photoframe.sh
+    > remount -o remount /usr
 
-**Note**: These changes are overwritten on the next software update!
 
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
