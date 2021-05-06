@@ -4,6 +4,8 @@ As the webui is just interfacing with the device using [HTTP POST](https://en.wi
 For switching the display on and off, photOS expects an HTTP POST request to `http://<photos-ip>/display` with the content `action=on` and `action=off`.
 Doing a http request from Node-Red is very simple:
 
+[[images/node-red_display_flow.png]]
+
 Please note that http-request node does JSON encoding of the payload by default. As photOS requires form data, a special header has to be added.
 
 Below is the flow code:
