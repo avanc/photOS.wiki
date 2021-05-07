@@ -24,12 +24,5 @@ _ssh_ into your device, edit `/data/etc/wpa_supplicant.conf` for wireless connec
 
 Starting with photOS 0.3.0, this can be done via the webui.
 
-**Note**: If you changed the file by hand in the past, the old photoframe.sh is still active due to overlay fs _magic_. This will cause problems with photOS >= 0.3.0. and manual intervention is needed:
-
-    > ssh root@photos-xxxxxxxx
-    > rm /data/usr/bin/photoframe.sh
-    > remount -o remount /usr
-
-
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
