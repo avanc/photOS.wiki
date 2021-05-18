@@ -24,5 +24,14 @@ _ssh_ into your device, edit `/data/etc/wpa_supplicant.conf` for wireless connec
 
 Starting with photOS 0.3.0, this can be done via the webui.
 
+
+### How do I deactivate photo shuffling?
+By default, photOS shuffles the displayed images. To deactivate it login to your device and add `SHUFFLE=false` to `/data/photoframe/conf/photoframe.conf` and restart the service:
+
+    > ssh root@photos-xxxxxxxx
+    > echo "SHUFFLE=false" >> /data/photoframe/conf/photoframe.conf
+    > /etc/init.d/S80photoframe restart
+
+
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
