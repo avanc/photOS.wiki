@@ -34,3 +34,11 @@ Additional parameters (default values are shown):
 After setting/changing the configuration, the service has to be restarted:
 
     > /etc/init.d/S81motiondetector restart
+
+## Debugging
+For debugging, stop the service and start the daemon by hand to get debug messages:
+
+    > ssh root@photos-xxxxxxxx
+    > /etc/init.d/S81motiondetector stop
+    > /usr/bin/motion_detector.py
+
