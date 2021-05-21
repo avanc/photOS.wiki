@@ -1,0 +1,1 @@
+* [Release Statistics](https://tooomm.github.io/github-release-stats/?username=avanc&repository=photOS)
