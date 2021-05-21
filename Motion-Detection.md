@@ -14,7 +14,7 @@ Instead, a simple button can also be connected between 3.3V and GND (please read
 Motion detection can be configured on the device by editing /data/photoframe/conf/motion_detector.conf on your device:
 
     > ssh root@photos-xxxxxxxx
-    > vim /data/photoframe/conf/motion_detector.conf
+    > vi /data/photoframe/conf/motion_detector.conf
 
 The mandatory configuration parameters are as follows:
 
