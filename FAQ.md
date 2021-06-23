@@ -33,5 +33,12 @@ By default, photOS shuffles the displayed images. To deactivate it login to your
     > /etc/init.d/S80photoframe restart
 
 
+### How can I see teh image filename?
+photOS can be configured to show the image filename in the upper left corner of the screen. To activate it login to your device and add `SHOW_FILENAME=true` to `/data/photoframe/conf/photoframe.conf` and restart the service:
+
+    > ssh root@photos-xxxxxxxx
+    > echo "SHOW_FILENAME=true" >> /data/photoframe/conf/photoframe.conf
+    > /etc/init.d/S80photoframe restart
+
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
