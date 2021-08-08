@@ -16,4 +16,8 @@ If it does not match to your screen have a look into the [official Raspberry Pi 
     hdmi_group=1
     hdmi_mode=34
 
+Thereafter, reboot the device:
+
+    > reboot
+
 _config.txt_ is located on the first partition, if you want to change it directly on the SD-Card with your computer.
