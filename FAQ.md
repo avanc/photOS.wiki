@@ -41,7 +41,7 @@ photOS can be configured to show the image filename in the upper left corner of 
     > /etc/init.d/S80photoframe restart
 
 ### How do I show videos?
-By default, photOS does not show videos and excludes them during sync to safe datarate. However, this feature can be activated by adding `SHOW_VIDEOS=true` to `/data/photoframe/conf/photoframe.conf`:
+By default, photOS does not show videos and excludes them during sync to safe datarate. However, this feature can be activated by adding `SHOW_VIDEOS=true` to `/data/photoframe/conf/photoframe.conf`. Therafter force the synchronisation to download videos and restart the photoframe service:
 
     > ssh root@photos-xxxxxxxx
     > echo "SHOW_VIDEOS=true" >> /data/photoframe/conf/photoframe.conf
