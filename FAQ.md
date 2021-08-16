@@ -40,5 +40,15 @@ photOS can be configured to show the image filename in the upper left corner of 
     > echo "SHOW_FILENAME=true" >> /data/photoframe/conf/photoframe.conf
     > /etc/init.d/S80photoframe restart
 
+### How do I show videos?
+By default, photOS does not show videos and excludes them during sync to safe datarate. However, this feature can be activated by adding `SHOW_VIDEOS=true` to `/data/photoframe/conf/photoframe.conf`:
+
+    > ssh root@photos-xxxxxxxx
+    > echo "SHOW_VIDEOS=true" >> /data/photoframe/conf/photoframe.conf
+    > /usr/bin/photoframe sync
+    > /etc/init.d/S80photoframe restart
+
+Please note that this feature has some glitches: After a video is shown, the previous image is visible again until the next image/video is loaded. 
+
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
