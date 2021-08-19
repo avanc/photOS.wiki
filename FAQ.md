@@ -48,7 +48,9 @@ By default, photOS does not show videos and excludes them during sync to safe da
     > /usr/bin/photoframe sync
     > /etc/init.d/S80photoframe restart
 
-Please note that this feature has some glitches: After a video is shown, the previous image is visible again until the next image/video is loaded. 
+Please note that this feature has some minor glitches:
+* [After a video is shown, the previous image is visible](https://github.com/avanc/photOS/issues/46)
+* [Video is not scaled to fill screen](https://github.com/avanc/photOS/issues/45)
 
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
