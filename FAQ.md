@@ -41,7 +41,7 @@ photOS can be configured to show the image filename in the upper left corner of 
     > /etc/init.d/S80photoframe restart
 
 ### How do I show videos?
-By default, photOS does not show videos and excludes them during sync to safe datarate. However, this feature can be activated by adding `SHOW_VIDEOS=true` to `/data/photoframe/conf/photoframe.conf`. Therafter force the synchronisation to download videos and restart the photoframe service:
+By default, photOS does not show videos and excludes them during sync to safe datarate. However, this feature can be activated by adding `SHOW_VIDEOS=true` to `/data/photoframe/conf/photoframe.conf`. Thereafter force the synchronisation to download videos and restart the photoframe service:
 
     > ssh root@photos-xxxxxxxx
     > echo "SHOW_VIDEOS=true" >> /data/photoframe/conf/photoframe.conf
@@ -51,6 +51,11 @@ By default, photOS does not show videos and excludes them during sync to safe da
 Please note that this feature has some minor glitches:
 * [After a video is shown, the previous image is visible](https://github.com/avanc/photOS/issues/46)
 * [Video is not scaled to fill screen](https://github.com/avanc/photOS/issues/45)
+
+### Why are system files which I edited manually not overwritten after an update?
+A system file (e.g. `/usr/bin/photoframe`) which were manually changed won't be overwritten during an update. This is because `/usr`, `/var/lib` and `/var/log` are mounted using OverlayFS. This means that changes are not stored in the original file but in `/data/usr`, `/data/varlib` and `/data/varlog`, respectively.
+
+At first, this sounds very handy but can cause some headache if the original file get some mandatory changes which are not visible. If you experience problems just remove the contents in `/data/usr` and `/data/varlib` and reboot the system.
 
 ## I want the bleeding edge!
 Great that you want to test new features and help development. Just follow the the instructions for [[activating pre-releases| Bleeding Edge]].
