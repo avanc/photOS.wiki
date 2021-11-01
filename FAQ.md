@@ -37,6 +37,20 @@ By default, photOS shuffles the displayed images. To deactivate it login to your
     > /etc/init.d/S80photoframe restart
 
 
+### How do I change the scaling / black bars while showing images?
+photOS decides based on the SMARTFIT parameter (0-100) if the image is scaled to fullscreen or black bars are added:
+* `SMARTFIT=0` means that 0% of the image can be hidden (i.e. always add black bars if aspect ratio does not fit)
+* `SMARTFIT=30` means that 30% of the image can be hidden (the default)
+* `SMARTFIT=50` means that half of the image can be hidden
+* `SMARTFIT=100` means that (theoretically) the whole image can be hidden (i.e. black bars are never added)
+
+To set the parameter add `SMARTFIT=_percentage_` to `/data/photoframe/conf/photoframe.conf` and restart the service:
+
+    > ssh root@photos-xxxxxxxx
+    > echo "SMARTFIT=25" >> /data/photoframe/conf/photoframe.conf
+    > /etc/init.d/S80photoframe restart
+
+
 ### How can I see the image filename?
 photOS can be configured to show the image filename in the upper left corner of the screen. To activate it login to your device and add `SHOW_FILENAME=true` to `/data/photoframe/conf/photoframe.conf` and restart the service:
 
