@@ -58,6 +58,7 @@ Check the CEC device ID of HDMI connected TV (usually "0") and update `/data/pho
     > echo 'scan' | cec-client -s -d 1
     > echo "CEC_DEVICE_ID=0" >> /data/photoframe/conf/photoframe.conf
 
+Now test it using the webui and turn the screen on and off.
 
 ### How can I see the image filename?
 photOS can be configured to show the image filename in the upper left corner of the screen. To activate it login to your device and add `SHOW_FILENAME=true` to `/data/photoframe/conf/photoframe.conf` and restart the service:
