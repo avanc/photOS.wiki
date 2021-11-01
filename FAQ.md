@@ -1,3 +1,7 @@
+## What file formats are supported?
+* images: jpeg, png
+* videos: mp4, mov
+
 ## How are photos downloaded?
 On startup and every half hour, photOS synchronizes photos from WebDAV to a local folder (i.e. download new photos and delete photos not available anymore). Thus, photOS can also show photos while the network is down.
 
