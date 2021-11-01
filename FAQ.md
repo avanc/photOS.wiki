@@ -51,6 +51,14 @@ To set the parameter add `SMARTFIT=_percentage_` to `/data/photoframe/conf/photo
     > /etc/init.d/S80photoframe restart
 
 
+### How do I turn a CEC compatible TV on/off?
+Check the CEC device ID of HDMI connected TV (usually "0") and update `/data/photoframe/conf/photoframe.conf` accordingly:
+
+    > ssh root@photos-xxxxxxxx
+    > echo 'scan' | cec-client -s -d 1
+    > echo "CEC_DEVICE_ID=0" >> /data/photoframe/conf/photoframe.conf
+
+
 ### How can I see the image filename?
 photOS can be configured to show the image filename in the upper left corner of the screen. To activate it login to your device and add `SHOW_FILENAME=true` to `/data/photoframe/conf/photoframe.conf` and restart the service:
 
