@@ -79,6 +79,18 @@ Please note that this feature has some minor glitches:
 * [After a video is shown, the previous image is visible](https://github.com/avanc/photOS/issues/46)
 * [Video is not scaled to fill screen](https://github.com/avanc/photOS/issues/45)
 
+### How to deactivate audio output via HDMI?
+Audio output can be deactivated in config.txt:
+
+    > ssh root@photos-xxxxxxxx
+    > mount -o remount,rw /boot
+    > echo "hdmi_ignore_edid_audio=1" >> /boot/config.txt
+    > sync
+    > reboot
+
+See [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/computers/config_txt.html#hdmi_ignore_edid_audio) for additional information.
+
+
 ### Why are system files which I edited manually not overwritten after an update?
 A system file (e.g. `/usr/bin/photoframe`) which were manually changed won't be overwritten during an update. This is because `/usr`, `/var/lib` and `/var/log` are mounted using OverlayFS. This means that changes are not stored in the original file but in `/data/usr`, `/data/varlib` and `/data/varlog`, respectively.
 
