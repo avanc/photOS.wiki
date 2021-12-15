@@ -23,7 +23,7 @@ The mandatory configuration parameters are as follows:
 * `COMMAND_ON=vcgencmd display_power 1`
     * The command executed, if motion is detected. Here: turning display on
 * `COMMAND_OFF=vcgencmd display_power 0`
-    * The command executed, if no motion is after an additional delay. Here: turning display off
+    * The command executed, if no motion is detected after an additional delay. Here: turning display off
 
 Additional parameters (default values are shown):
 * `INTERNAL_RESISTOR=off`
