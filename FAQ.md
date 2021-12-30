@@ -1,3 +1,16 @@
+What image do I have to use with my board?
+* photOS-raspberrypi-...img.xz
+    * Raspberry Pi
+    * Raspberry Pi Zero
+    * Raspberry Pi Zero W
+* photOS-raspberrypi2-...img.xz
+    * Raspberry Pi 2
+* photOS-raspberrypi3-...img.xz
+    * Raspberry Pi 3
+    * Raspberry Pi Zero 2 W
+* photOS-raspberrypi4-...img.xz
+    * Raspberry Pi 4
+
 ## What file formats are supported?
 * images: jpeg, png
 * videos: mp4, mov
