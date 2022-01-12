@@ -1,4 +1,4 @@
-# Multiple Wi-Fi Networks
+## Multiple Wi-Fi Networks
 
 If several Wi-Fi networks are configured, a priority can be added to wpa_supplicant.conf. The highest priority is chosen first.
 
