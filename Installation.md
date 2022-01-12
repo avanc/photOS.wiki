@@ -27,5 +27,6 @@ This page describes the installation of a prebuild image. If you want to compile
               ssid="YOURSSID"
               psk="YOURKEY"
             }
+      See [[Wifi]] for additional details on Wifi configuration.
 
 5. After first boot, photOS greets you with a placeholder image and points you to the URL of the webui, were the system can be [[configured|Configuration]] (e.g. WebDAV credentials and operation schedule).
