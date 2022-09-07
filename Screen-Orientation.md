@@ -3,6 +3,7 @@ Depending on your needs, photOS can also be configured to show the images in por
 The following commands are executed on the device, so login into it:
 
     > ssh root@photos-xxxxxxxx
+    > mount -o remount,rw /boot
 
 Find the corresponding rotation in the [official Raspberry Pi documentation](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md) and add it to _/boot/config.txt_ (e.g. 90 degree clockwise):
 
