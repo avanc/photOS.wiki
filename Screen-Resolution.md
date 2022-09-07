@@ -3,6 +3,7 @@ It might be possible that photOS can't detect the screen resolution correctly (b
 The following commands are executed on the device, so login into it:
 
     > ssh root@photos-xxxxxxxx
+    > mount -o remount,rw /boot
 
 First check the detected resolution:
 
