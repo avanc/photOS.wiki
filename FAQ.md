@@ -85,7 +85,7 @@ By default, photOS does not show videos and excludes them during sync to safe da
 
     > ssh root@photos-xxxxxxxx
     > echo "SHOW_VIDEOS=true" >> /data/photoframe/conf/photoframe.conf
-    > /usr/bin/photoframe sync
+    > /usr/bin/photoframe.sh sync
     > /etc/init.d/S80photoframe restart
 
 Please note that this feature has some minor glitches:
