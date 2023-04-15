@@ -3,3 +3,7 @@ If the webdav server runs using a self-signed certificate (e.g. because it is on
     > scp your-self-signed-certificate.pem root@photos-xxxxxxxx:/data/photoframe/conf/webdav_cert.pem
 
 This certificate will be used to verify the webdav server on next sync.
+
+If you get errors like "can't read server certificate" the file permissions of the certificate file needs to be changed:
+
+    > chmod a+r /data/photoframe/conf/webdav_cert.pem
