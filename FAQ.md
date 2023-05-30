@@ -103,6 +103,15 @@ Audio output can be deactivated in config.txt:
 
 See [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/computers/config_txt.html#hdmi_ignore_edid_audio) for additional information.
 
+### How to avoid reboots if network connection is not working?
+The watchdog which checks for network connection can be deactivated in `/data/etc/netwatch.conf` to avoid reboot of the system:
+
+    > ssh root@photos-xxxxxxxx
+    > echo "LINK_WATCH=false" >> /data/etc/netwatch.conf
+    > sync
+    > reboot
+
+Note: The device won't automatically reconnect. The device needs to be restarted to try connecting to the network again.
 
 ### Why are system files which I edited manually not overwritten after an update?
 A system file (e.g. `/usr/bin/photoframe`) which were manually changed won't be overwritten during an update. This is because `/usr`, `/var/lib` and `/var/log` are mounted using OverlayFS. This means that changes are not stored in the original file but in `/data/usr`, `/data/varlib` and `/data/varlog`, respectively.
