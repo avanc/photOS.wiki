@@ -63,6 +63,16 @@ To set the parameter add `SMARTFIT=_percentage_` to `/data/photoframe/conf/photo
     > echo "SMARTFIT=25" >> /data/photoframe/conf/photoframe.conf
     > /etc/init.d/S80photoframe restart
 
+#### I still see unnecessary black bars...
+Overscan is [still](https://github.com/avanc/photOS/issues/51) activated by default, which can cause black borders. As workaround, `disable_overscan=1` can be set in `/boot/config.txt`:
+
+    > ssh root@photos-xxxxxxxx
+    > mount -o remount,rw /boot
+    > echo "disable_overscan=1" >> /boot/config.txt
+    > sync
+    > reboot
+ 
+
 
 ### How do I turn a CEC compatible TV on/off?
 Check the CEC device ID of HDMI connected TV (usually "0") and update `/data/photoframe/conf/photoframe.conf` accordingly:
